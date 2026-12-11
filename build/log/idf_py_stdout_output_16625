@@ -1,0 +1,53 @@
+Command: ninja flash
+[1/5] cd /home/om/my_projects/host_bootloader2/build/esp-idf/esptool_py && /home/om/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/om/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/om/my_projects/host_bootloader2/build/partition_table/partition-table.bin /home/om/my_projects/host_bootloader2/build/host_bootloader2.bin
+host_bootloader2.bin binary size 0x5b4b0 bytes. Smallest app partition is 0x100000 bytes. 0xa4b50 bytes (64%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /home/om/my_projects/host_bootloader2/build/bootloader/esp-idf/esptool_py && /home/om/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/om/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/om/my_projects/host_bootloader2/build/bootloader/bootloader.bin
+Bootloader binary size 0x6680 bytes. 0x980 bytes (8%) free.
+[2/3] cd /home/om/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/om/esp/esp-idf -D "SERIAL_TOOL=/home/om/.espressif/python_env/idf5.5_py3.10_env/bin/python;;/home/om/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/om/my_projects/host_bootloader2/build -P /home/om/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32 -p /dev/ttyUSB0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 host_bootloader2.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.10.0
+Serial port /dev/ttyUSB0
+Connecting....
+Chip is ESP32-D0WD-V3 (revision v3.1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 58:2a:bd:d7:44:8c
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00001000 to 0x00007fff...
+Flash will be erased from 0x00010000 to 0x0006bfff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 26240 bytes to 16493...
+Writing at 0x00001000... (50 %)
+Writing at 0x000075ef... (100 %)
+Wrote 26240 bytes (16493 compressed) at 0x00001000 in 0.9 seconds (effective 240.7 kbit/s)...
+Hash of data verified.
+Compressed 373936 bytes to 201788...
+Writing at 0x00010000... (7 %)
+Writing at 0x0001c965... (15 %)
+Writing at 0x00026bd3... (23 %)
+Writing at 0x0002c52e... (30 %)
+Writing at 0x000339cf... (38 %)
+Writing at 0x0003a737... (46 %)
+Writing at 0x000416f1... (53 %)
+Writing at 0x00049423... (61 %)
+Writing at 0x0004f656... (69 %)
+Writing at 0x00054de8... (76 %)
+Writing at 0x0005b3a3... (84 %)
+Writing at 0x000620ee... (92 %)
+Writing at 0x0006936a... (100 %)
+Wrote 373936 bytes (201788 compressed) at 0x00010000 in 4.6 seconds (effective 643.8 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 310.7 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

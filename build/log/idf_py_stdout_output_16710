@@ -1,0 +1,102 @@
+Command: /home/om/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/om/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/om/my_projects/host_bootloader2/build/host_bootloader2.elf /home/om/my_projects/host_bootloader2/build/bootloader/bootloader.elf -m '/home/om/.espressif/python_env/idf5.5_py3.10_env/bin/python' '/home/om/esp/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov  2 2026 10:56:10[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=31ea0h (204448) map[0m
+[0;32mI (158) esp_image: segment 1: paddr=00041ec8 vaddr=3ffb0000 size=023f8h (  9208) load[0m
+[0;32mI (162) esp_image: segment 2: paddr=000442c8 vaddr=40080000 size=0bd50h ( 48464) load[0m
+[0;32mI (181) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=19164h (102756) map[0m
+[0;32mI (217) esp_image: segment 4: paddr=0006918c vaddr=4008bd50 size=022cch (  8908) load[0m
+[0;32mI (220) esp_image: segment 5: paddr=0006b460 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (227) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (228) boot: Disabling RNG early entropy source...[0m
+[0;32mI (242) cpu_start: Multicore app[0m
+[0;32mI (251) cpu_start: Pro cpu start user code[0m
+[0;32mI (251) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (251) app_init: Application information:[0m
+[0;32mI (251) app_init: Project name:     host_bootloader2[0m
+[0;32mI (255) app_init: App version:      1[0m
+[0;32mI (259) app_init: Compile time:     Nov  2 2026 10:55:56[0m
+[0;32mI (264) app_init: ELF file SHA256:  7536632d6...[0m
+[0;32mI (268) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (273) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (276) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (280) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (285) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (291) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (296) heap_init: At 3FFB2CC8 len 0002D338 (180 KiB): DRAM[0m
+[0;32mI (301) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (306) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (312) heap_init: At 4008E01C len 00011FE4 (71 KiB): IRAM[0m
+[0;32mI (318) spi_flash: detected chip: generic[0m
+[0;32mI (321) spi_flash: flash io: dio[0m
+[0;33mW (324) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (336) main_task: Started on CPU0[0m
+[0;32mI (346) main_task: Calling app_main()[0m
+[0;32mI (346) HOST_FLASHER: Initializing flasher...[0m
+[0;33mW (346) HOST_FLASHER: Put target into download mode now.[0m
+[0;33mW (346) HOST_FLASHER: Hold BOOT, press and release EN, then release BOOT.[0m
+[0;32mI (10836) HOST_FLASHER: Target connected.[0m
+[0;32mI (11496) HOST_FLASHER: Written: 4096 / 156096 bytes[0m
+[0;32mI (11876) HOST_FLASHER: Written: 8192 / 156096 bytes[0m
+[0;32mI (12256) HOST_FLASHER: Written: 12288 / 156096 bytes[0m
+[0;32mI (12636) HOST_FLASHER: Written: 16384 / 156096 bytes[0m
+[0;32mI (13016) HOST_FLASHER: Written: 20480 / 156096 bytes[0m
+[0;32mI (13396) HOST_FLASHER: Written: 24576 / 156096 bytes[0m
+[0;32mI (13776) HOST_FLASHER: Written: 28672 / 156096 bytes[0m
+[0;32mI (14156) HOST_FLASHER: Written: 32768 / 156096 bytes[0m
+[0;32mI (14536) HOST_FLASHER: Written: 36864 / 156096 bytes[0m
+[0;32mI (14926) HOST_FLASHER: Written: 40960 / 156096 bytes[0m
+[0;32mI (15316) HOST_FLASHER: Written: 45056 / 156096 bytes[0m
+[0;32mI (15706) HOST_FLASHER: Written: 49152 / 156096 bytes[0m
+[0;32mI (16116) HOST_FLASHER: Written: 53248 / 156096 bytes[0m
+[0;32mI (16526) HOST_FLASHER: Written: 57344 / 156096 bytes[0m
+[0;32mI (16926) HOST_FLASHER: Written: 61440 / 156096 bytes[0m
+[0;32mI (17336) HOST_FLASHER: Written: 65536 / 156096 bytes[0m
+[0;32mI (17726) HOST_FLASHER: Written: 69632 / 156096 bytes[0m
+[0;32mI (18116) HOST_FLASHER: Written: 73728 / 156096 bytes[0m
+[0;32mI (18506) HOST_FLASHER: Written: 77824 / 156096 bytes[0m
+[0;32mI (18886) HOST_FLASHER: Written: 81920 / 156096 bytes[0m
+[0;32mI (19276) HOST_FLASHER: Written: 86016 / 156096 bytes[0m
+[0;32mI (19666) HOST_FLASHER: Written: 90112 / 156096 bytes[0m
+[0;32mI (20046) HOST_FLASHER: Written: 94208 / 156096 bytes[0m
+[0;32mI (20436) HOST_FLASHER: Written: 98304 / 156096 bytes[0m
+[0;32mI (20816) HOST_FLASHER: Written: 102400 / 156096 bytes[0m
+[0;32mI (21196) HOST_FLASHER: Written: 106496 / 156096 bytes[0m
+[0;32mI (21586) HOST_FLASHER: Written: 110592 / 156096 bytes[0m
+[0;32mI (21966) HOST_FLASHER: Written: 114688 / 156096 bytes[0m
+[0;32mI (22356) HOST_FLASHER: Written: 118784 / 156096 bytes[0m
+[0;32mI (22736) HOST_FLASHER: Written: 122880 / 156096 bytes[0m
+[0;32mI (23136) HOST_FLASHER: Written: 126976 / 156096 bytes[0m
+[0;32mI (23536) HOST_FLASHER: Written: 131072 / 156096 bytes[0m
+[0;32mI (23976) HOST_FLASHER: Written: 135168 / 156096 bytes[0m
+[0;32mI (24386) HOST_FLASHER: Written: 139264 / 156096 bytes[0m
+[0;32mI (24806) HOST_FLASHER: Written: 143360 / 156096 bytes[0m
+[0;32mI (25206) HOST_FLASHER: Written: 147456 / 156096 bytes[0m
+[0;32mI (25596) HOST_FLASHER: Written: 151552 / 156096 bytes[0m
+[0;32mI (25976) HOST_FLASHER: Written: 155648 / 156096 bytes[0m
+[0;32mI (26026) HOST_FLASHER: Written: 156096 / 156096 bytes[0m
+[0;32mI (26256) HOST_FLASHER: Firmware flashed and verified successfully.[0m
+[0;32mI (26366) main_task: Returned from app_main()[0m

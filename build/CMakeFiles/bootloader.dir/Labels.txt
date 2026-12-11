@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/om/my_projects/host_bootloader2/build/CMakeFiles/bootloader
+/home/om/my_projects/host_bootloader2/build/CMakeFiles/bootloader.rule
+/home/om/my_projects/host_bootloader2/build/CMakeFiles/bootloader-complete.rule
+/home/om/my_projects/host_bootloader2/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/om/my_projects/host_bootloader2/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/om/my_projects/host_bootloader2/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/om/my_projects/host_bootloader2/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/om/my_projects/host_bootloader2/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/om/my_projects/host_bootloader2/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/om/my_projects/host_bootloader2/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

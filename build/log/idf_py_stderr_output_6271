@@ -1,0 +1,2 @@
+Command: ninja all
+ninja: error: '../main/target_firmware/hello_world.bin', needed by 'hello_world.bin.S', missing and no known rule to make it

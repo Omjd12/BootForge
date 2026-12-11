@@ -1,0 +1,17 @@
+Command: ninja all
+[1/10] Performing build step for 'bootloader'
+[1/1] cd /home/om/my_projects/host_bootloader2/build/bootloader/esp-idf/esptool_py && /home/om/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/om/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/om/my_projects/host_bootloader2/build/bootloader/bootloader.bin
+Bootloader binary size 0x6680 bytes. 0x980 bytes (8%) free.
+[2/8] Generating ../../hello_world.bin.S
+[3/8] Building ASM object esp-idf/main/CMakeFiles/__idf_main.dir/__/__/hello_world.bin.S.obj
+[4/8] Linking C static library esp-idf/main/libmain.a
+[5/8] Generating esp-idf/esp_system/ld/sections.ld
+[6/8] Linking CXX executable host_bootloader2.elf
+[7/8] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32 image...
+Merged 2 ELF sections
+Successfully created esp32 image.
+Generated /home/om/my_projects/host_bootloader2/build/host_bootloader2.bin
+[8/8] cd /home/om/my_projects/host_bootloader2/build/esp-idf/esptool_py && /home/om/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/om/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/om/my_projects/host_bootloader2/build/partition_table/partition-table.bin /home/om/my_projects/host_bootloader2/build/host_bootloader2.bin
+host_bootloader2.bin binary size 0xed990 bytes. Smallest app partition is 0x100000 bytes. 0x12670 bytes (7%) free.

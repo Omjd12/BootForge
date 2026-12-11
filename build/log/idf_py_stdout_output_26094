@@ -1,0 +1,248 @@
+Command: /home/om/.espressif/python_env/idf5.5_py3.10_env/bin/python /home/om/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/om/my_projects/host_bootloader2/build/host_bootloader2.elf /home/om/my_projects/host_bootloader2/build/bootloader/bootloader.elf -m '/home/om/.espressif/python_env/idf5.5_py3.10_env/bin/python' '/home/om/esp/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6380
+ho 0 tail 12 room 4
+load:0x40078000,len:15916
+load:0x40080400,len:3860
+entry 0x40080638
+[0;32mI (29) boot: ESP-IDF v5.5.1-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Nov  2 2026 10:56:10[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.1[0m
+[0;32mI (34) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (38) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (45) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (52) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (65) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=c48f0h (805104) map[0m
+[0;32mI (364) esp_image: segment 1: paddr=000d4918 vaddr=3ffb0000 size=023f8h (  9208) load[0m
+[0;32mI (367) esp_image: segment 2: paddr=000d6d18 vaddr=40080000 size=09300h ( 37632) load[0m
+[0;32mI (382) esp_image: segment 3: paddr=000e0020 vaddr=400d0020 size=19164h (102756) map[0m
+[0;32mI (418) esp_image: segment 4: paddr=000f918c vaddr=40089300 size=04d1ch ( 19740) load[0m
+[0;32mI (425) esp_image: segment 5: paddr=000fdeb0 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (433) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (433) boot: Disabling RNG early entropy source...[0m
+[0;32mI (445) cpu_start: Multicore app[0m
+[0;32mI (454) cpu_start: Pro cpu start user code[0m
+[0;32mI (454) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (454) app_init: Application information:[0m
+[0;32mI (454) app_init: Project name:     host_bootloader2[0m
+[0;32mI (459) app_init: App version:      1[0m
+[0;32mI (462) app_init: Compile time:     Nov  2 2026 10:55:56[0m
+[0;32mI (467) app_init: ELF file SHA256:  dc2af19d6...[0m
+[0;32mI (471) app_init: ESP-IDF:          v5.5.1-dirty[0m
+[0;32mI (476) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (480) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (484) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (488) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (494) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (499) heap_init: At 3FFB2CC8 len 0002D338 (180 KiB): DRAM[0m
+[0;32mI (504) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (509) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (515) heap_init: At 4008E01C len 00011FE4 (71 KiB): IRAM[0m
+[0;32mI (522) spi_flash: detected chip: generic[0m
+[0;32mI (524) spi_flash: flash io: dio[0m
+[0;33mW (527) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (540) main_task: Started on CPU0[0m
+[0;32mI (550) main_task: Calling app_main()[0m
+[0;32mI (550) HOST_FLASHER: Initializing flasher...[0m
+[0;33mW (550) HOST_FLASHER: Put target into download mode now.[0m
+[0;33mW (550) HOST_FLASHER: Hold BOOT, press and release EN, then release BOOT.[0m
+[0;32mI (11240) HOST_FLASHER: Target connected.[0m
+[0;32mI (12800) HOST_FLASHER: Written: 4096 / 756752 bytes[0m
+[0;32mI (13180) HOST_FLASHER: Written: 8192 / 756752 bytes[0m
+[0;32mI (13560) HOST_FLASHER: Written: 12288 / 756752 bytes[0m
+[0;32mI (13940) HOST_FLASHER: Written: 16384 / 756752 bytes[0m
+[0;32mI (14320) HOST_FLASHER: Written: 20480 / 756752 bytes[0m
+[0;32mI (14700) HOST_FLASHER: Written: 24576 / 756752 bytes[0m
+[0;32mI (15080) HOST_FLASHER: Written: 28672 / 756752 bytes[0m
+[0;32mI (15460) HOST_FLASHER: Written: 32768 / 756752 bytes[0m
+[0;32mI (15840) HOST_FLASHER: Written: 36864 / 756752 bytes[0m
+[0;32mI (16220) HOST_FLASHER: Written: 40960 / 756752 bytes[0m
+[0;32mI (16600) HOST_FLASHER: Written: 45056 / 756752 bytes[0m
+[0;32mI (16980) HOST_FLASHER: Written: 49152 / 756752 bytes[0m
+[0;32mI (17360) HOST_FLASHER: Written: 53248 / 756752 bytes[0m
+[0;32mI (17740) HOST_FLASHER: Written: 57344 / 756752 bytes[0m
+[0;32mI (18120) HOST_FLASHER: Written: 61440 / 756752 bytes[0m
+[0;32mI (18500) HOST_FLASHER: Written: 65536 / 756752 bytes[0m
+[0;32mI (18880) HOST_FLASHER: Written: 69632 / 756752 bytes[0m
+[0;32mI (19270) HOST_FLASHER: Written: 73728 / 756752 bytes[0m
+[0;32mI (19650) HOST_FLASHER: Written: 77824 / 756752 bytes[0m
+[0;32mI (20030) HOST_FLASHER: Written: 81920 / 756752 bytes[0m
+[0;32mI (20410) HOST_FLASHER: Written: 86016 / 756752 bytes[0m
+[0;32mI (20800) HOST_FLASHER: Written: 90112 / 756752 bytes[0m
+[0;32mI (21180) HOST_FLASHER: Written: 94208 / 756752 bytes[0m
+[0;32mI (21560) HOST_FLASHER: Written: 98304 / 756752 bytes[0m
+[0;32mI (21940) HOST_FLASHER: Written: 102400 / 756752 bytes[0m
+[0;32mI (22320) HOST_FLASHER: Written: 106496 / 756752 bytes[0m
+[0;32mI (22700) HOST_FLASHER: Written: 110592 / 756752 bytes[0m
+[0;32mI (23080) HOST_FLASHER: Written: 114688 / 756752 bytes[0m
+[0;32mI (23460) HOST_FLASHER: Written: 118784 / 756752 bytes[0m
+[0;32mI (23850) HOST_FLASHER: Written: 122880 / 756752 bytes[0m
+[0;32mI (24240) HOST_FLASHER: Written: 126976 / 756752 bytes[0m
+[0;32mI (24640) HOST_FLASHER: Written: 131072 / 756752 bytes[0m
+[0;32mI (25030) HOST_FLASHER: Written: 135168 / 756752 bytes[0m
+[0;32mI (25420) HOST_FLASHER: Written: 139264 / 756752 bytes[0m
+[0;32mI (25810) HOST_FLASHER: Written: 143360 / 756752 bytes[0m
+[0;32mI (26190) HOST_FLASHER: Written: 147456 / 756752 bytes[0m
+[0;32mI (26580) HOST_FLASHER: Written: 151552 / 756752 bytes[0m
+[0;32mI (26970) HOST_FLASHER: Written: 155648 / 756752 bytes[0m
+[0;32mI (27350) HOST_FLASHER: Written: 159744 / 756752 bytes[0m
+[0;32mI (27740) HOST_FLASHER: Written: 163840 / 756752 bytes[0m
+[0;32mI (28120) HOST_FLASHER: Written: 167936 / 756752 bytes[0m
+[0;32mI (28510) HOST_FLASHER: Written: 172032 / 756752 bytes[0m
+[0;32mI (28900) HOST_FLASHER: Written: 176128 / 756752 bytes[0m
+[0;32mI (29280) HOST_FLASHER: Written: 180224 / 756752 bytes[0m
+[0;32mI (29660) HOST_FLASHER: Written: 184320 / 756752 bytes[0m
+[0;32mI (30040) HOST_FLASHER: Written: 188416 / 756752 bytes[0m
+[0;32mI (30430) HOST_FLASHER: Written: 192512 / 756752 bytes[0m
+[0;32mI (30810) HOST_FLASHER: Written: 196608 / 756752 bytes[0m
+[0;32mI (31200) HOST_FLASHER: Written: 200704 / 756752 bytes[0m
+[0;32mI (31590) HOST_FLASHER: Written: 204800 / 756752 bytes[0m
+[0;32mI (31980) HOST_FLASHER: Written: 208896 / 756752 bytes[0m
+[0;32mI (32370) HOST_FLASHER: Written: 212992 / 756752 bytes[0m
+[0;32mI (32760) HOST_FLASHER: Written: 217088 / 756752 bytes[0m
+[0;32mI (33150) HOST_FLASHER: Written: 221184 / 756752 bytes[0m
+[0;32mI (33530) HOST_FLASHER: Written: 225280 / 756752 bytes[0m
+[0;32mI (33920) HOST_FLASHER: Written: 229376 / 756752 bytes[0m
+[0;32mI (34300) HOST_FLASHER: Written: 233472 / 756752 bytes[0m
+[0;32mI (34680) HOST_FLASHER: Written: 237568 / 756752 bytes[0m
+[0;32mI (35060) HOST_FLASHER: Written: 241664 / 756752 bytes[0m
+[0;32mI (35480) HOST_FLASHER: Written: 245760 / 756752 bytes[0m
+[0;32mI (35870) HOST_FLASHER: Written: 249856 / 756752 bytes[0m
+[0;32mI (36250) HOST_FLASHER: Written: 253952 / 756752 bytes[0m
+[0;32mI (36650) HOST_FLASHER: Written: 258048 / 756752 bytes[0m
+[0;32mI (37050) HOST_FLASHER: Written: 262144 / 756752 bytes[0m
+[0;32mI (37460) HOST_FLASHER: Written: 266240 / 756752 bytes[0m
+[0;32mI (37860) HOST_FLASHER: Written: 270336 / 756752 bytes[0m
+[0;32mI (38270) HOST_FLASHER: Written: 274432 / 756752 bytes[0m
+[0;32mI (38670) HOST_FLASHER: Written: 278528 / 756752 bytes[0m
+[0;32mI (39070) HOST_FLASHER: Written: 282624 / 756752 bytes[0m
+[0;32mI (39470) HOST_FLASHER: Written: 286720 / 756752 bytes[0m
+[0;32mI (39870) HOST_FLASHER: Written: 290816 / 756752 bytes[0m
+[0;32mI (40270) HOST_FLASHER: Written: 294912 / 756752 bytes[0m
+[0;32mI (40670) HOST_FLASHER: Written: 299008 / 756752 bytes[0m
+[0;32mI (41070) HOST_FLASHER: Written: 303104 / 756752 bytes[0m
+[0;32mI (41470) HOST_FLASHER: Written: 307200 / 756752 bytes[0m
+[0;32mI (41880) HOST_FLASHER: Written: 311296 / 756752 bytes[0m
+[0;32mI (42280) HOST_FLASHER: Written: 315392 / 756752 bytes[0m
+[0;32mI (42680) HOST_FLASHER: Written: 319488 / 756752 bytes[0m
+[0;32mI (43080) HOST_FLASHER: Written: 323584 / 756752 bytes[0m
+[0;32mI (43480) HOST_FLASHER: Written: 327680 / 756752 bytes[0m
+[0;32mI (43870) HOST_FLASHER: Written: 331776 / 756752 bytes[0m
+[0;32mI (44270) HOST_FLASHER: Written: 335872 / 756752 bytes[0m
+[0;32mI (44670) HOST_FLASHER: Written: 339968 / 756752 bytes[0m
+[0;32mI (45060) HOST_FLASHER: Written: 344064 / 756752 bytes[0m
+[0;32mI (45460) HOST_FLASHER: Written: 348160 / 756752 bytes[0m
+[0;32mI (45860) HOST_FLASHER: Written: 352256 / 756752 bytes[0m
+[0;32mI (46260) HOST_FLASHER: Written: 356352 / 756752 bytes[0m
+[0;32mI (46660) HOST_FLASHER: Written: 360448 / 756752 bytes[0m
+[0;32mI (47060) HOST_FLASHER: Written: 364544 / 756752 bytes[0m
+[0;32mI (47470) HOST_FLASHER: Written: 368640 / 756752 bytes[0m
+[0;32mI (47860) HOST_FLASHER: Written: 372736 / 756752 bytes[0m
+[0;32mI (48260) HOST_FLASHER: Written: 376832 / 756752 bytes[0m
+[0;32mI (48670) HOST_FLASHER: Written: 380928 / 756752 bytes[0m
+[0;32mI (49080) HOST_FLASHER: Written: 385024 / 756752 bytes[0m
+[0;32mI (49480) HOST_FLASHER: Written: 389120 / 756752 bytes[0m
+[0;32mI (49880) HOST_FLASHER: Written: 393216 / 756752 bytes[0m
+[0;32mI (50290) HOST_FLASHER: Written: 397312 / 756752 bytes[0m
+[0;32mI (50690) HOST_FLASHER: Written: 401408 / 756752 bytes[0m
+[0;32mI (51090) HOST_FLASHER: Written: 405504 / 756752 bytes[0m
+[0;32mI (51520) HOST_FLASHER: Written: 409600 / 756752 bytes[0m
+[0;32mI (51950) HOST_FLASHER: Written: 413696 / 756752 bytes[0m
+[0;32mI (52340) HOST_FLASHER: Written: 417792 / 756752 bytes[0m
+[0;32mI (52720) HOST_FLASHER: Written: 421888 / 756752 bytes[0m
+[0;32mI (53110) HOST_FLASHER: Written: 425984 / 756752 bytes[0m
+[0;32mI (53490) HOST_FLASHER: Written: 430080 / 756752 bytes[0m
+[0;32mI (53870) HOST_FLASHER: Written: 434176 / 756752 bytes[0m
+[0;32mI (54260) HOST_FLASHER: Written: 438272 / 756752 bytes[0m
+[0;32mI (54640) HOST_FLASHER: Written: 442368 / 756752 bytes[0m
+[0;32mI (55030) HOST_FLASHER: Written: 446464 / 756752 bytes[0m
+[0;32mI (55410) HOST_FLASHER: Written: 450560 / 756752 bytes[0m
+[0;32mI (55800) HOST_FLASHER: Written: 454656 / 756752 bytes[0m
+[0;32mI (56190) HOST_FLASHER: Written: 458752 / 756752 bytes[0m
+[0;32mI (56570) HOST_FLASHER: Written: 462848 / 756752 bytes[0m
+[0;32mI (56950) HOST_FLASHER: Written: 466944 / 756752 bytes[0m
+[0;32mI (57330) HOST_FLASHER: Written: 471040 / 756752 bytes[0m
+[0;32mI (57720) HOST_FLASHER: Written: 475136 / 756752 bytes[0m
+[0;32mI (58100) HOST_FLASHER: Written: 479232 / 756752 bytes[0m
+[0;32mI (58480) HOST_FLASHER: Written: 483328 / 756752 bytes[0m
+[0;32mI (58870) HOST_FLASHER: Written: 487424 / 756752 bytes[0m
+[0;32mI (59250) HOST_FLASHER: Written: 491520 / 756752 bytes[0m
+[0;32mI (59630) HOST_FLASHER: Written: 495616 / 756752 bytes[0m
+[0;32mI (60020) HOST_FLASHER: Written: 499712 / 756752 bytes[0m
+[0;32mI (60400) HOST_FLASHER: Written: 503808 / 756752 bytes[0m
+[0;32mI (60790) HOST_FLASHER: Written: 507904 / 756752 bytes[0m
+[0;32mI (61170) HOST_FLASHER: Written: 512000 / 756752 bytes[0m
+[0;32mI (61550) HOST_FLASHER: Written: 516096 / 756752 bytes[0m
+[0;32mI (61930) HOST_FLASHER: Written: 520192 / 756752 bytes[0m
+[0;32mI (62310) HOST_FLASHER: Written: 524288 / 756752 bytes[0m
+[0;32mI (62690) HOST_FLASHER: Written: 528384 / 756752 bytes[0m
+[0;32mI (63070) HOST_FLASHER: Written: 532480 / 756752 bytes[0m
+[0;32mI (63460) HOST_FLASHER: Written: 536576 / 756752 bytes[0m
+[0;32mI (63840) HOST_FLASHER: Written: 540672 / 756752 bytes[0m
+[0;32mI (64220) HOST_FLASHER: Written: 544768 / 756752 bytes[0m
+[0;32mI (64600) HOST_FLASHER: Written: 548864 / 756752 bytes[0m
+[0;32mI (64980) HOST_FLASHER: Written: 552960 / 756752 bytes[0m
+[0;32mI (65370) HOST_FLASHER: Written: 557056 / 756752 bytes[0m
+[0;32mI (65770) HOST_FLASHER: Written: 561152 / 756752 bytes[0m
+[0;32mI (66160) HOST_FLASHER: Written: 565248 / 756752 bytes[0m
+[0;32mI (66560) HOST_FLASHER: Written: 569344 / 756752 bytes[0m
+[0;32mI (66950) HOST_FLASHER: Written: 573440 / 756752 bytes[0m
+[0;32mI (67350) HOST_FLASHER: Written: 577536 / 756752 bytes[0m
+[0;32mI (67740) HOST_FLASHER: Written: 581632 / 756752 bytes[0m
+[0;32mI (68140) HOST_FLASHER: Written: 585728 / 756752 bytes[0m
+[0;32mI (68520) HOST_FLASHER: Written: 589824 / 756752 bytes[0m
+[0;32mI (68910) HOST_FLASHER: Written: 593920 / 756752 bytes[0m
+[0;32mI (69290) HOST_FLASHER: Written: 598016 / 756752 bytes[0m
+[0;32mI (69680) HOST_FLASHER: Written: 602112 / 756752 bytes[0m
+[0;32mI (70060) HOST_FLASHER: Written: 606208 / 756752 bytes[0m
+[0;32mI (70440) HOST_FLASHER: Written: 610304 / 756752 bytes[0m
+[0;32mI (70830) HOST_FLASHER: Written: 614400 / 756752 bytes[0m
+[0;32mI (71210) HOST_FLASHER: Written: 618496 / 756752 bytes[0m
+[0;32mI (71600) HOST_FLASHER: Written: 622592 / 756752 bytes[0m
+[0;32mI (71980) HOST_FLASHER: Written: 626688 / 756752 bytes[0m
+[0;32mI (72360) HOST_FLASHER: Written: 630784 / 756752 bytes[0m
+[0;32mI (72750) HOST_FLASHER: Written: 634880 / 756752 bytes[0m
+[0;32mI (73130) HOST_FLASHER: Written: 638976 / 756752 bytes[0m
+[0;32mI (73530) HOST_FLASHER: Written: 643072 / 756752 bytes[0m
+[0;32mI (73910) HOST_FLASHER: Written: 647168 / 756752 bytes[0m
+[0;32mI (74310) HOST_FLASHER: Written: 651264 / 756752 bytes[0m
+[0;32mI (74720) HOST_FLASHER: Written: 655360 / 756752 bytes[0m
+[0;32mI (75100) HOST_FLASHER: Written: 659456 / 756752 bytes[0m
+[0;32mI (75510) HOST_FLASHER: Written: 663552 / 756752 bytes[0m
+[0;32mI (75900) HOST_FLASHER: Written: 667648 / 756752 bytes[0m
+[0;32mI (76300) HOST_FLASHER: Written: 671744 / 756752 bytes[0m
+[0;32mI (76710) HOST_FLASHER: Written: 675840 / 756752 bytes[0m
+[0;32mI (77110) HOST_FLASHER: Written: 679936 / 756752 bytes[0m
+[0;32mI (77510) HOST_FLASHER: Written: 684032 / 756752 bytes[0m
+[0;32mI (77900) HOST_FLASHER: Written: 688128 / 756752 bytes[0m
+[0;32mI (78310) HOST_FLASHER: Written: 692224 / 756752 bytes[0m
+[0;32mI (78710) HOST_FLASHER: Written: 696320 / 756752 bytes[0m
+[0;32mI (79110) HOST_FLASHER: Written: 700416 / 756752 bytes[0m
+[0;32mI (79560) HOST_FLASHER: Written: 704512 / 756752 bytes[0m
+[0;32mI (79990) HOST_FLASHER: Written: 708608 / 756752 bytes[0m
+[0;32mI (80400) HOST_FLASHER: Written: 712704 / 756752 bytes[0m
+[0;32mI (80810) HOST_FLASHER: Written: 716800 / 756752 bytes[0m
+[0;32mI (81200) HOST_FLASHER: Written: 720896 / 756752 bytes[0m
+[0;32mI (81610) HOST_FLASHER: Written: 724992 / 756752 bytes[0m
+[0;32mI (82010) HOST_FLASHER: Written: 729088 / 756752 bytes[0m
+[0;32mI (82410) HOST_FLASHER: Written: 733184 / 756752 bytes[0m
+[0;32mI (82820) HOST_FLASHER: Written: 737280 / 756752 bytes[0m
+[0;32mI (83230) HOST_FLASHER: Written: 741376 / 756752 bytes[0m
+[0;32mI (83630) HOST_FLASHER: Written: 745472 / 756752 bytes[0m
+[0;32mI (84030) HOST_FLASHER: Written: 749568 / 756752 bytes[0m
+[0;32mI (84410) HOST_FLASHER: Written: 753664 / 756752 bytes[0m
+[0;32mI (84700) HOST_FLASHER: Written: 756752 / 756752 bytes[0m
+[0;32mI (85780) HOST_FLASHER: Firmware flashed and verified successfully.[0m
+[0;32mI (85890) main_task: Returned from app_main()[0m

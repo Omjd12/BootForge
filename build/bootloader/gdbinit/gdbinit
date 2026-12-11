@@ -1,0 +1,2 @@
+source /home/om/my_projects/host_bootloader2/build/bootloader/gdbinit/symbols
+source /home/om/my_projects/host_bootloader2/build/bootloader/gdbinit/connect
