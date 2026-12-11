@@ -10,7 +10,8 @@ The project uses Espressif's `esp_serial_flasher` library to establish communica
 
 The following diagram illustrates the UART communication and control connections between the host and target ESP32.
 
-![BootForge hardware wiring diagram](bootforge.png)
+<img width="2160" height="2160" alt="bootforge" src="https://github.com/user-attachments/assets/d1e33741-5d15-44fb-9ca9-211dd3c2ee89" />
+
 
 ## Overview
 
